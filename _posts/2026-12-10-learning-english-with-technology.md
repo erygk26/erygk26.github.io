@@ -1,7 +1,9 @@
 ---
 layout: post
-title: "Learning English with Technology"
+title: Learning English with Technology
+permalink: /learning-english-with-technology.html
 ---
+
 
 Technology is an important part of our daily lives. We use phones, computers, and the internet almost every day. 
 Technology also helps us learn new things, especially English. We can watch videos, listen to music, play games, and read texts online. 
