@@ -12,8 +12,8 @@ lang: en
 header_pages:
   - index.md
   - about.md
-  - topic.md
-  -blog.md
+  - blog.md
+  - presentation.md
 
 plugins:
   - jekyll-feed
